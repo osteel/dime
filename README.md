@@ -386,7 +386,7 @@ Here is a summary of the important rules:
 * The sent quantity must exclude the fee's quantity when the sent asset and the fee's currency are the same;
 * The sent asset's market value must be based on the reported sent quantity;
 * In `receive` transactions, the market value is the received asset's market value;
-* Use HMRC's [exchange rates](https://www.gov.uk/government/publications/hmrc-exchange-rates-for-2023-monthly "HMRC exchange rates for 2023: monthly") to convert foreign currency amounts to pound sterling.
+* Use HMRC's [exchange rates](https://www.trade-tariff.service.gov.uk/exchange_rates "HMRC currency exchange monthly rates") to convert foreign currency amounts to pound sterling.
 
 If you got this far you must have realised by now that reporting transactions is a bit of work. Dime grants you more control over your reporting but the trade-off is that it is your responsibility to do it well.
 
@@ -415,6 +415,10 @@ Instead of reporting a single transaction, you'd report the following transactio
 
 While expressed as three different transactions, Dime will identify that in each case the Chimera NFT is being received, and will update its cost basis accordingly (the total amount here being £450).
 </details>
+
+#### Tokenised funds
+
+Dime doesn't support tokenised units or shares in authorised investment funds. HMRC [treats these](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75100 "CRYPTO75100") as the fund holding itself rather than as a separate cryptoasset.
 
 ## How it works
 
